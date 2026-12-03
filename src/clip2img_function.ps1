@@ -8,7 +8,7 @@
         
             Mode        LastWriteTime   Length Name
             ----        -------------   ------ ----
-            -a--- 2023/03/18    22:32   171680 2023-03-18___hoge.png
+            -a--- 2023/03/18    22:32   171680 2023-03-18_hoge.png
 
     clip2img [directory] [-DirView] [-MSPaint] [-View]
     clip2img -d ~/Documents
@@ -85,7 +85,7 @@
     clip2img -MSPaint -Clip -Directory ~/Pictures -DirView -AutoPrefix -Name "hoge"
         Mode        LastWriteTime   Length Name
         ----        -------------   ------ ----
-        -a--- 2023/03/18    22:32   171680 2023-03-18___hoge.png
+        -a--- 2023/03/18    22:32   171680 2023-03-18_hoge.png
 
 
 #>
@@ -108,7 +108,7 @@ function clip2img {
         [string] $AutoPrefixFormat = 'yyyy-MM-dd',
 
         [Parameter(Mandatory=$False)]
-        [string] $AutoPrefixDelimiter = '___',
+        [string] $AutoPrefixDelimiter = '_',
 
         [Parameter(Mandatory=$False)]
         [Alias('p')] [switch] $MSPaint,
