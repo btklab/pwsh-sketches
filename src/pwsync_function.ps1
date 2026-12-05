@@ -361,7 +361,7 @@ function pwsync {
 
     # test robocopy command
     if ( -not (isCommandExist robocopy) ){
-        Write-Eroor "Robocopy is not found." -ErrorAction Stop
+        Write-Error "Robocopy is not found." -ErrorAction Stop
     }
 
     # test paths
