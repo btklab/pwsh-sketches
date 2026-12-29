@@ -4,6 +4,9 @@ function Invoke-RichTree {
     .SYNOPSIS
         Invoke-RichTree (Alias: lst) -- Generates visual directory tree with regex filtering.
         
+        A visual overview of your file system,
+        designed for exploration rather than exhaustive inspection.
+        
         Generates a highly optimized, colorized, and visual directory tree with regex filtering, 
         multi-column layout capabilities, and clickable hyperlinks.
         
